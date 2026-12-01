@@ -1,4 +1,4 @@
-![Header](https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0F172A,100:164E63&text=Привет!%20Я%20Frontend-разработчик&fontColor=FFFFFF&fontSize=34&fontAlignY=45&desc=Создаю%20современные%20веб-приложения&descSize=16&descAlignY=65&animation=fadeIn)
+![Header](./assets/profile-banner.svg)
 
 ## 👨‍💻 Обо мне
 
