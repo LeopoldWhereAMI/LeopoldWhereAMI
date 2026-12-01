@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">Привет! Я Frontend-разработчик</title>
+  <desc id="desc">Создаю современные веб-приложения</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1424"/>
+      <stop offset=".58" stop-color="#102c42"/>
+      <stop offset="1" stop-color="#075568"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#fb923c"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#0ea5b7" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#0ea5b7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="260" rx="22" fill="url(#bg)"/>
+  <circle cx="1010" cy="135" r="250" fill="url(#glow)"/>
+  <path d="M0 215 C210 175 320 275 520 230 S850 175 1200 215" fill="none" stroke="#38bdf8" stroke-opacity=".14" stroke-width="2"/>
+  <path d="M0 238 C240 198 350 290 610 238 S940 195 1200 235" fill="none" stroke="#fb923c" stroke-opacity=".12" stroke-width="2"/>
+  <path d="M850 0 L1200 0 L1200 260 L1010 260 Z" fill="#07111f" opacity=".22"/>
+  <g opacity=".24" fill="none" stroke="#7dd3fc" stroke-width="3">
+    <path d="M890 78 l-28 25 28 25"/>
+    <path d="M948 78 l28 25 -28 25"/>
+    <path d="M930 68 l-22 70"/>
+  </g>
+  <g transform="translate(930 82)">
+    <rect x="0" y="0" width="205" height="120" rx="12" fill="#07111f" stroke="#38bdf8" stroke-opacity=".65" stroke-width="2"/>
+    <rect x="10" y="10" width="185" height="100" rx="6" fill="#0b1728"/>
+    <path d="M-18 126 H223 L205 139 H0 Z" fill="#172c3c" stroke="#64748b" stroke-opacity=".7"/>
+    <path d="M78 127 h48 l-5 5 h-38z" fill="#64748b" opacity=".55"/>
+    <text x="102" y="67" text-anchor="middle" fill="#94a3b8" font-family="Arial,sans-serif" font-size="35" font-weight="700">&lt;/&gt;</text>
+  </g>
+  <rect x="54" y="55" width="5" height="145" rx="3" fill="url(#accent)"/>
+  <text x="88" y="117" fill="#f8fafc" font-family="Arial,sans-serif" font-size="43" font-weight="700">Привет! Я <tspan fill="#fb923c">Frontend-разработчик</tspan></text>
+  <text x="90" y="166" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="24">Создаю современные веб-приложения</text>
+  <text x="90" y="211" fill="#67e8f9" font-family="monospace" font-size="15" letter-spacing="2">REACT  ·  NEXT.JS  ·  TYPESCRIPT</text>
+</svg>
